@@ -1,5 +1,5 @@
 # Mountain Bromo
-https://ijenbromovacation.com/wp-content/uploads/2022/07/Mountain-Bromo_13-holidays-tour-768x512.jpg.webp
+https://ijenbromovacation.com/wp-content/uploads/2022/07/Mountain-Bromo_13-holidays-tour-768x512.jpg
 
 ## Mount Bromo Tourist Attraction
 Mount Bromo, the name comes from Sanskrit, Brahma, one of the Main Gods in Hindu belief. In Tengger, spelled Brama, is an active volcano in East Java, Indonesia. The mountain is at an altitude of 2,329 meters above sea level and is in four districts, namely Probolinggo, Pasuruan, Lumajang, and Malang.
